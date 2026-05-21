@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kabita Katuwal | Profile</title>
+    <style>
+        :root {
+            --primary: #5f7a6f;
+            --pink: #F5AFAF;
+            --peach: #FFD6A6;
+            --offwhite: #f9f6f0;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(135deg, #f9f6f0 0%, #f5ede4 100%);
+            color: #333;
+            line-height: 1.75;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary), #4a6457);
+            color: white;
+            padding: 1.3rem 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        header h1 { font-size: 2.1rem; font-weight: 600; }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            margin-left: 28px;
+        }
+
+        nav a:hover { color: var(--peach); }
+
+        .container {
+            max-width: 1100px;
+            margin: 45px auto;
+            padding: 0 20px;
+        }
+
+        .profile-card {
+            background: white;
+            border-radius: 26px;
+            box-shadow: 0 12px 35px rgba(0,0,0,0.07);
+            overflow: hidden;
+        }
+
+        .profile-header {
+            background: linear-gradient(135deg, var(--primary), #4a6457);
+            color: white;
+            text-align: center;
+            padding: 65px 20px 45px;
+        }
+
+        .profile-img {
+            width: 205px;
+            height: 245px;
+            border-radius: 22px;
+            object-fit: cover;
+            border: 8px solid white;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+            margin-bottom: 22px;
+        }
+
+        .content { padding: 55px 65px; }
+
+        .section { margin-bottom: 48px; }
+
+        .section-title {
+            font-size: 1.7rem;
+            color: var(--primary);
+            margin-bottom: 22px;
+            padding-bottom: 12px;
+            border-bottom: 4px solid var(--pink);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.06);
+        }
+
+        th {
+            background: linear-gradient(135deg, var(--pink), var(--peach));
+            color: #333;
+            padding: 17px 15px;
+            text-align: left;
+            font-weight: 600;
+        }
+
+        td {
+            padding: 17px 15px;
+            border-bottom: 1px solid #f5e9d8;
+        }
+
+        tr:hover { background: #fdf6ed; }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 22px;
+            margin-top: 12px;
+        }
+
+        .info-grid p {
+            background: #fffaf0;
+            padding: 12px 18px;
+            border-radius: 12px;
+            border-left: 5px solid var(--peach);
+        }
+
+        .back-btn {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--pink), var(--peach));
+            color: #333;
+            padding: 15px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 30px;
+            transition: all 0.3s;
+        }
+
+        .back-btn:hover {
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Kabita Katuwal</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="bidhya.html">Bidhya</a>
+            <a href="kabita.html">Kabita</a>
+            <a href="puja.html">Puja</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="profile-card">
+            <div class="profile-header">
+                <img src="./kabita.jpg.jpeg" alt="Kabita Katuwal" class="profile-img">
+                <h1>Kabita Katuwal</h1>
+            </div>
+
+            <div class="content">
+
+                <div class="section">
+                    <div class="section-title">Contact Information</div>
+                    <div class="info-grid">
+                        <p><strong>Nationality:</strong> Nepalese</p>
+                        <p><strong>Current Address:</strong> Kyoto City, Japan</p>
+                        <p><strong>Email:</strong> <a href="mailto:kabita@gmail.com">kabita@gmail.com</a></p>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <div class="section-title">About Me</div>
+                    <p>I love travelling with my family and friends. I am an introvert person who enjoys spending quality time with my daughter.</p>
+                </div>
+
+                <div class="section">
+                    <div class="section-title">Education History</div>
+                    <table>
+                        <thead><tr><th>Degree</th><th>Institution</th><th>Year</th></tr></thead>
+                        <tbody>
+                            <tr><td>Master of Science in Information Technology</td><td>KCGI</td><td>2026 – Present</td></tr>
+                            <tr><td>Bachelor of Education in English</td><td>Tribhuvan University</td><td>2022</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="section">
+                    <div class="section-title">Languages</div>
+                    <table>
+                        <thead><tr><th>Language</th><th>Proficiency</th></tr></thead>
+                        <tbody>
+                            <tr><td>Nepali</td><td>Native</td></tr>
+                            <tr><td>English</td><td>Fluent</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="section">
+                    <div class="section-title">Hobbies & Interests</div>
+                    <table>
+                        <thead><tr><th>Hobby</th><th>Description</th></tr></thead>
+                        <tbody>
+                            <tr><td>Travelling</td><td>Exploring new places with family</td></tr>
+                            <tr><td>Spending time with daughter</td><td>Creating memories</td></tr>
+                            <tr><td>Reading</td><td>Gaining knowledge</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="section">
+                    <div class="section-title">My Video</div>
+                    <iframe width="100%" height="420"
+                     src="https://www.youtube.com/embed/EnWiFkoBxRg" 
+                     frameborder="0" allowfullscreen>
+                    </iframe>
+                </div>
+
+
+                 <div class="section">
+                    <div class="section-title">Find Me</div>
+                    <iframe width="100%" height="420" 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d224463.70356553473!2d83.67597326205386!3d28.4721563446755!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3995f69b98264d51%3A0x48fd51cb6932d80b!2sGhandruk%2033700%2C%20Nepal!5e0!3m2!1sen!2sjp!4v1779345706890!5m2!1sen!2sjp" 
+                        style="border:0; border-radius:16px;" 
+                        allowfullscreen="" loading="lazy">
+                    </iframe>
+                </div>
+
+                <div style="text-align: center;">
+                    <a href="index.html" class="back-btn">← Back to Home</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

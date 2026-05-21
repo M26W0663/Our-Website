@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bidhya Pandit | Profile</title>
+    <style>
+        :root {
+            --primary: #5f7a6f;      
+            --pink: #F5AFAF;        /* Soft Pink */
+            --peach: #FFD6A6;       /* Soft Peach */
+            --offwhite: #f9f6f0;
+            --light: #f4ede3;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(135deg, #f9f6f0 0%, #f5ede4 100%);
+            color: #333;
+            line-height: 1.75;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary), #4a6457);
+            color: white;
+            padding: 1.3rem 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        header h1 {
+            font-size: 2.1rem;
+            font-weight: 600;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            margin-left: 28px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--peach);
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 45px auto;
+            padding: 0 20px;
+        }
+
+        .profile-card {
+            background: white;
+            border-radius: 26px;
+            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.07);
+            overflow: hidden;
+        }
+
+        .profile-header {
+            background: linear-gradient(135deg, var(--primary), #4a6457);
+            color: white;
+            text-align: center;
+            padding: 65px 20px 45px;
+        }
+
+        .profile-img {
+            width: 205px;
+            height: 245px;
+            border-radius: 22px;
+            object-fit: cover;
+            border: 8px solid white;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+            margin-bottom: 22px;
+        }
+
+        .content {
+            padding: 55px 65px;
+        }
+
+        .section {
+            margin-bottom: 48px;
+        }
+
+        .section-title {
+            font-size: 1.7rem;
+            color: var(--primary);
+            margin-bottom: 22px;
+            padding-bottom: 12px;
+            border-bottom: 4px solid var(--pink);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 5px 18px rgba(0, 0, 0, 0.06);
+        }
+
+        th {
+            background: linear-gradient(135deg, var(--pink), var(--peach));
+            color: #333;
+            padding: 17px 15px;
+            text-align: left;
+            font-weight: 600;
+        }
+
+        td {
+            padding: 17px 15px;
+            border-bottom: 1px solid #f5e9d8;
+        }
+
+        tr:hover {
+            background: #fdf6ed;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 22px;
+            margin-top: 12px;
+        }
+
+        .info-grid p {
+            background: #fffaf0;
+            padding: 12px 18px;
+            border-radius: 12px;
+            border-left: 5px solid var(--peach);
+        }
+
+        .back-btn {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--pink), var(--peach));
+            color: #333;
+            padding: 15px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 30px;
+            transition: all 0.3s;
+            box-shadow: 0 5px 15px rgba(245, 175, 175, 0.3);
+        }
+
+        .back-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(255, 214, 166, 0.4);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Bidhya Pandit</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="bidhya.html">Bidhya</a>
+            <a href="kabita.html">Kabita</a>
+            <a href="puja.html">Puja</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="profile-card">
+            <div class="profile-header">
+                <img src="bidhya.jpg.JPG" alt="Bidhya Pandit" class="profile-img">
+                <h1>Bidhya Pandit</h1>
+            </div>
+
+            <div class="content">
+
+                <div class="section">
+                    <div class="section-title">Contact Information</div>
+                    <div class="info-grid">
+                        <p><strong>Nationality:</strong> Nepalese</p>
+                        <p><strong>Gender:</strong> Female</p>
+                        <p><strong>Email:</strong> <a href="mailto:07bidhya@gmail.com">07bidhya@gmail.com</a></p>
+                        <p><strong>Address:</strong> Hetauda Metropolitan City, Makwanpur</p>
+                        <p><strong>Portfolio:</strong> <a href="https://bidhya.pandit.com.np" target="_blank">Pandit Bidhya</a></p>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <div class="section-title">About Me</div>
+                    <p>
+                        Dedicated and passionate educator with hands-on experience teaching science to elementary level students. 
+                        I strive to create an engaging and supportive learning environment for young learners.
+                    </p>
+                </div>
+
+                <div class="section">
+                    <div class="section-title">Work Experience</div>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Position</th>
+                                <th>Organization</th>
+                                <th>Responsibilities</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Science Facilitator</td>
+                                <td>—</td>
+                                <td>Taught science to elementary students and developed engaging learning materials</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="section">
+                    <div class="section-title">Education History</div>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Degree / Level</th>
+                                <th>Institution</th>
+                                <th>Year</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Post Graduate Diploma in Counselling Psychology</td>
+                                <td>Trichandra Campus, Tribhuvan University</td>
+                                <td>—</td>
+                            </tr>
+                            <tr>
+                                <td>Bachelor Degree in Business</td>
+                                <td>Texas International College, Nepal</td>
+                                <td>—</td>
+                            </tr>
+                            <tr>
+                                <td>Higher Studies</td>
+                                <td>Hetauda School of Management</td>
+                                <td>—</td>
+                            </tr>
+                            <tr>
+                                <td>Secondary Education</td>
+                                <td>Sunrise English Boarding School</td>
+                                <td>—</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="section">
+                    <div class="section-title">Languages</div>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Language</th>
+                                <th>Proficiency</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Nepali</td><td>Native</td></tr>
+                            <tr><td>English</td><td>Fluent</td></tr>
+                            <tr><td>Hindi</td><td>Fluent</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="section">
+                    <div class="section-title">Hobbies & Interests</div>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Hobby</th>
+                                <th>Description</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Listening to Music</td><td>Relaxing and finding inspiration</td></tr>
+                            <tr><td>Making New Friends</td><td>Building meaningful connections</td></tr>
+                            <tr><td>Travelling</td><td>Exploring new places and cultures</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="section">
+                    <div class="section-title">My YouTube Video</div>
+                    <iframe width="100%" height="420" 
+                        src="https://www.youtube.com/embed/BHACKCNDMW8" 
+                        frameborder="0" 
+                        allow="accelerometer;
+                         autoplay; clipboard-write;
+                         encrypted-media; gyroscope; picture-in-picture" 
+                        allowfullscreen>
+                    </iframe>
+                </div>
+
+                <div class="section">
+                    <div class="section-title">Find Me</div>
+                    <iframe width="100%" height="420" 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d224463.70356553473!2d83.67597326205386!3d28.4721563446755!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3995f69b98264d51%3A0x48fd51cb6932d80b!2sGhandruk%2033700%2C%20Nepal!5e0!3m2!1sen!2sjp!4v1779345706890!5m2!1sen!2sjp" 
+                        style="border:0; border-radius:16px;" 
+                        allowfullscreen="" loading="lazy">
+                    </iframe>
+                </div>
+
+                <div style="text-align: center;">
+                    <a href="index.html" class="back-btn">← Back to Home</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
